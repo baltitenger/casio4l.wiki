@@ -144,7 +144,7 @@ the driver supports DMA (Direct Memory Access), it may also be more efficient,
 since it doesn't require an extra copy between kernel and user space.
 
 While drivers technically only need to implement one of the methods, supporting
-2more can allow a wider range of clients to work with our device. Normally this
+more can allow a wider range of clients to work with our device. Normally this
 would require quite a lot of boilerplate code: `READWRITE` needs `read()` and
 `poll()`, `STREAMING` needs `mmap()`, `poll()`, and 5-6 extra `ioctl`s depending
 on what method they support for buffer allocation. Since this would have to be
